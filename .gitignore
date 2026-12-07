@@ -1,0 +1,46 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Env & secrets (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Node / Bun / frontend build output
+node_modules/
+frontend/dist/
+frontend/build/
+*.tsbuildinfo
+
+# Local data & volumes (postgres/qdrant data, sqlite files)
+data/
+*.sqlite3
+*.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local agent tooling (never commit local skills/plugins)
+.agents/
+.opencode/
+
+# playwright test artifacts
+.playwright-mcp/
+frontend/test-results/
+frontend/playwright-report/
+frontend/blob-report/
+
+# Vite cache / Vitest coverage
+frontend/.vite/
+frontend/coverage/
