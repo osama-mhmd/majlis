@@ -104,6 +104,62 @@ export function Footer() {
         <StarDivider />
         <p className="font-heading mt-3">مجلس — MAJLIS</p>
         <p className="muted-t text-sm">حلقة خاصة · عربية أولًا</p>
+        <section className="mt-6" aria-label="فريق العمل">
+          <h2 className="font-heading text-base">فريق العمل</h2>
+          <ul className="muted-t mt-2 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm">
+            <li>
+              <a
+                href="https://github.com/Mahmoud-El-Saeed"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-ui hover:underline"
+              >
+                محمود السعيد
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/osama-mhmd"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-ui hover:underline"
+              >
+                أسامه مصطفي
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/mahmoud-shabbour"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-ui hover:underline"
+              >
+                محمود شبور
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/Mahmoudassy22"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-ui hover:underline"
+              >
+                محمود عاصي
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/judge252"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-ui hover:underline"
+              >
+                أحمد القاضي
+              </a>
+            </li>
+          </ul>
+        </section>
+        <p className="muted-t mt-6 text-xs">© 2026 مجلس - جميع الحقوق محفوظة</p>
       </div>
     </footer>
   )
