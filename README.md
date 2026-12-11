@@ -139,7 +139,7 @@ See `docs/ops/runbook.md` for the full procedure.
 
 ## Team
 
-- Mahmoud El Saeed Mohammed
+- Mahmoud El Saeed Mohammed --> **Leader** *Backend and AI*
 - Ahmed Hany Elkady
 - Osama Mohammed Mostafa
 - Mahmoud Mohammed Shabbour
