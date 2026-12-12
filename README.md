@@ -143,4 +143,4 @@ See `docs/ops/runbook.md` for the full procedure.
 - Ahmed Hany Elkady
 - Osama Mohammed Mostafa
 - Mahmoud Mohammed Shabbour
-- Mahmoud Ahmed Assy
+- Mahmoud Ahmed Assy --> **Product Manager** 
